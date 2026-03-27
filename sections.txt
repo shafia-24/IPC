@@ -1,0 +1,109 @@
+Section 1: Theft
+Section 2: Robbery
+Section 3: Burglary
+Section 4: Shoplifting
+Section 5: Pickpocketing
+Section 6: Snatching
+Section 7: Fraud
+Section 8: Identity theft
+Section 9: Credit card fraud
+Section 10: Online scam
+
+Section 11: Cyberbullying
+Section 12: Hacking
+Section 13: Data breach
+Section 14: Phishing attack
+Section 15: Malware distribution
+Section 16: Ransomware attack
+Section 17: Social media impersonation
+Section 18: Online harassment
+Section 19: Digital stalking
+Section 20: Privacy violation
+
+Section 21: Assault
+Section 22: Aggravated assault
+Section 23: Domestic violence
+Section 24: Physical abuse
+Section 25: Verbal abuse
+Section 26: Threatening behavior
+Section 27: Intimidation
+Section 28: Harassment
+Section 29: Workplace harassment
+Section 30: Public nuisance
+
+Section 31: Kidnapping
+Section 32: Child abduction
+Section 33: Human trafficking
+Section 34: Forced labor
+Section 35: Illegal detention
+Section 36: Hostage taking
+Section 37: Extortion
+Section 38: Blackmail
+Section 39: Coercion
+Section 40: Threat to life
+
+Section 41: Murder
+Section 42: Attempted murder
+Section 43: Manslaughter
+Section 44: Negligent homicide
+Section 45: Poisoning
+Section 46: Hit and run
+Section 47: Dangerous driving
+Section 48: Drunk driving
+Section 49: Road rage
+Section 50: Reckless endangerment
+
+Section 51: Drug possession
+Section 52: Drug trafficking
+Section 53: Drug manufacturing
+Section 54: Illegal substance sale
+Section 55: Smuggling
+Section 56: Illegal arms possession
+Section 57: Arms trafficking
+Section 58: Explosives possession
+Section 59: Illegal weapon use
+Section 60: Terror threats
+
+Section 61: Sexual harassment
+Section 62: Sexual assault
+Section 63: Stalking
+Section 64: Voyeurism
+Section 65: Public indecency
+Section 66: Obscene acts
+Section 67: Workplace misconduct
+Section 68: Abuse of authority
+Section 69: Grooming minor
+Section 70: Forced marriage
+
+Section 71: Vandalism
+Section 72: Property damage
+Section 73: Arson
+Section 74: Graffiti
+Section 75: Trespassing
+Section 76: Illegal construction
+Section 77: Environmental damage
+Section 78: Water pollution
+Section 79: Noise pollution
+Section 80: Wildlife harm
+
+Section 81: Bribery
+Section 82: Corruption
+Section 83: Tax evasion
+Section 84: Money laundering
+Section 85: Insider trading
+Section 86: Embezzlement
+Section 87: Abuse of power
+Section 88: Election fraud
+Section 89: Fake documentation
+Section 90: Forgery
+
+Section 91: False reporting
+Section 92: Perjury
+Section 93: Evidence tampering
+Section 94: Obstruction of justice
+Section 95: Contempt of authority
+Section 96: Illegal assembly
+Section 97: Rioting
+Section 98: Public disorder
+Section 99: Hate speech
+Section 100: Misinformation spread
